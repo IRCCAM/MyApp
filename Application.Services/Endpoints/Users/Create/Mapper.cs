@@ -1,6 +1,5 @@
 ﻿using FastEndpoints;
 using System.Globalization;
-using Application.Core.Entities;
 using Application.Core.DTOs.User;
 
 namespace Application.Services.Endpoints.Users.Create
@@ -16,11 +15,7 @@ namespace Application.Services.Endpoints.Users.Create
                 Email = r.Email.ToLower(),
             };
 
-        public override Response FromEntity(CreateUserRequest e) 
+        public override Response FromEntity(CreateUserRequest e)
         => new();
-
-        //=> new ()
-        //    {
-        //        Id = e.Id
     };
 }
